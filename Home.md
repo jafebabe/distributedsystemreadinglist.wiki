@@ -8,3 +8,4 @@ Welcome to the distributedsystemreadinglist wiki!
 
 ## Rate Control
 1. http://tech.domain.com.au/2017/11/protect-your-api-resources-with-rate-limiting/
+2. https://blog.figma.com/an-alternative-approach-to-rate-limiting-f8a06cf7c94c
